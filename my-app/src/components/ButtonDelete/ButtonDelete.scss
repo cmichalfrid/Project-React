@@ -1,0 +1,15 @@
+.delete-btn {
+  margin-top: 5px;
+  background-color: crimson;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  width: 100%;
+
+  &:hover {
+    background-color: darkred;
+  }
+}

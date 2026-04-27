@@ -1,0 +1,29 @@
+.Home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  min-height: calc(100vh - 80px);
+  background: linear-gradient(135deg, #e0f7fa, #f1f8e9);
+
+  .hero {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 600px;
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #00796b;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+      color: #555;
+    }
+  }
+}
